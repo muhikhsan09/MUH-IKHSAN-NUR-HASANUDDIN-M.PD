@@ -1,0 +1,6 @@
+{
+  "name": "SpeakUp SMA",
+  "description": "Aplikasi interaktif latihan speaking Bahasa Inggris SMA Kelas XI materi Analytical Exposition Text.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

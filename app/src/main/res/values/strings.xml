@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">SpeakUp SMA</string>
+    <string name="app_subtitle">Latihan Speaking Kelas XI</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_expressions">Expressions</string>
+    <string name="nav_mimic">Mimic</string>
+    <string name="nav_quiz">Quiz</string>
+    <string name="nav_speakup">SpeakUp</string>
+    <string name="nav_reflect">Reflect</string>
+    <string name="cd_profile_info">Profil Siswa dan Informasi Aplikasi</string>
+    <string name="cd_reflect_corner">Buka Reflection Corner</string>
+    <string name="cd_play_tts">Putar pengucapan audio</string>
+    <string name="cd_stop_tts">Hentikan audio</string>
+    <string name="cd_bookmark">Simpan ungkapan favorit</string>
+    <string name="cd_mic_practice">Mulai rekam pelafalan</string>
+    <string name="cd_hero_banner">Ilustrasi SpeakUp SMA</string>
+</resources>
